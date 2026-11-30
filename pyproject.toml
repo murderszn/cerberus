@@ -26,7 +26,7 @@ dependencies = []
 # deterministic scanner (`cerberus scan` / examine.py) stays stdlib-only
 # and never needs these.
 agent = [
-  "httpx>=0.28.1",
+  "httpx>=0.29.0",
   "rich>=15.0.0",
   "pyyaml>=6.0.3",
   "prompt_toolkit>=3.0.53",
